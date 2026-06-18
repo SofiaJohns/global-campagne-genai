@@ -1,0 +1,31 @@
+{
+  "country": "BE",
+  "language": "fr",
+  "tone": "chaleureux, authentique, inclusif, sophistiqué",
+  "avoid": [
+    "arrogance ou ton trop corporatiste",
+    "exagération sur les bénéfices santé",
+    "clichés trop parisiens ou internationaux",
+    "comparaisons dénigrantes"
+  ],
+  "preferences": [
+    "moments de partage entre amis",
+    "culture des terrasses et festivals",
+    "simplicité et authenticité",
+    "esprit de fête estivale"
+  ],
+  "regulatory": [
+    "respect du code de la publicité pour les denrées alimentaires (JEP)",
+    "interdiction de cibler les mineurs pour les produits à haute teneur en sucre",
+    "obligation de mentionner le site mangerbouger.be ou équivalent"
+  ],
+  "local_context": "L'été belge est synonyme de retrouvailles en terrasse, de festivals de musique renommés et de profiter intensément des rares journées ensoleillées.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola est une marque déposée. Pour votre santé, évitez de manger trop gras, trop sucré, trop salé."
+}

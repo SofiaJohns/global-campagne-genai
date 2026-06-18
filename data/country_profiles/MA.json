@@ -1,0 +1,33 @@
+{
+  "country": "MA",
+  "language": "fr",
+  "tone": "chaleureux, authentique, rassembleur, sophistiqué",
+  "avoid": [
+    "références explicites à l'alcool",
+    "scènes de proximité physique excessive",
+    "gaspillage alimentaire",
+    "claims nutritionnels non validés"
+  ],
+  "preferences": [
+    "hospitalité marocaine",
+    "moments de partage en famille",
+    "fraîcheur estivale",
+    "paysages côtiers marocains",
+    "célébration de la culture locale"
+  ],
+  "regulatory": [
+    "interdiction de publicité trompeuse sur les bienfaits santé",
+    "obligation de mentionner la teneur en sucre",
+    "respect des valeurs culturelles et religieuses locales",
+    "transparence sur les données personnelles (loi 09-08)"
+  ],
+  "local_context": "L'été au Maroc est marqué par une vie nocturne animée, des retrouvailles familiales prolongées et une culture de la terrasse très forte face à la chaleur méditerranéenne.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola est une marque déposée. À consommer avec modération."
+}

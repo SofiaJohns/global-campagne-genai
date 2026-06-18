@@ -1,0 +1,31 @@
+{
+  "country": "MY",
+  "language": "ms",
+  "tone": "ceria, inklusif, mesra keluarga, bertenaga",
+  "avoid": [
+    "elemen yang menyinggung sensitiviti agama atau budaya",
+    "imej yang terlalu menjolok mata atau tidak sopan",
+    "tuntutan kesihatan yang mengelirukan",
+    "penggunaan bahasa yang terlalu santai atau tidak hormat"
+  ],
+  "preferences": [
+    "semangat perpaduan (muhibbah)",
+    "kegembiraan berkumpul bersama keluarga",
+    "cuaca tropika yang panas",
+    "keraian perayaan dan cuti sekolah"
+  ],
+  "regulatory": [
+    "pematuhan kepada Kod Pengiklanan Malaysia (ASA)",
+    "larangan iklan makanan dan minuman tidak sihat kepada kanak-kanak (MOH)",
+    "keperluan pelabelan nutrisi yang jelas mengikut Akta Makanan 1983"
+  ],
+  "local_context": "Musim panas di Malaysia adalah waktu untuk percutian keluarga, kenduri-kendara, dan menikmati minuman sejuk bagi menyejukkan badan di bawah cuaca tropika yang terik.",
+  "copy_max_chars": {
+    "meta_1x1": 100,
+    "meta_9x16": 70,
+    "meta_1_91x1": 100,
+    "tiktok_9x16": 50,
+    "google_16x9": 70
+  },
+  "legal_mentions": "Coca-Cola adalah tanda dagangan berdaftar. Nikmati secara sederhana."
+}

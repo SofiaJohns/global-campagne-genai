@@ -1,0 +1,31 @@
+{
+  "country": "AR",
+  "language": "es",
+  "tone": "cercano, emocional, auténtico, festivo",
+  "avoid": [
+    "lenguaje excesivamente formal o distante",
+    "representaciones de consumo solitario",
+    "exceso de tecnicismos nutricionales",
+    "imágenes que ignoren la diversidad cultural local"
+  ],
+  "preferences": [
+    "asados y reuniones familiares",
+    "el ritual del encuentro",
+    "fútbol y pasión compartida",
+    "el verano en la costa atlántica"
+  ],
+  "regulatory": [
+    "Ley 27.642 de Promoción de la Alimentación Saludable (etiquetado frontal de advertencia)",
+    "prohibición de publicidad dirigida a niños de productos con sellos de advertencia",
+    "obligatoriedad de incluir la leyenda 'Exceso en azúcares' si corresponde"
+  ],
+  "local_context": "El verano argentino se vive con la intensidad de las vacaciones escolares, los encuentros al aire libre, los asados de fin de semana y la cultura de compartir momentos alrededor de una mesa larga.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola es una marca registrada. Beber con moderación. Ley 27.642: Exceso en azúcares."
+}

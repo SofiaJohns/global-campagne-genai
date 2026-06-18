@@ -1,0 +1,32 @@
+{
+  "country": "PT",
+  "language": "pt",
+  "tone": "autêntico, caloroso, descontraído, otimista",
+  "avoid": [
+    "excesso de formalidade",
+    "promessas de saúde ou benefícios nutricionais",
+    "linguagem agressiva ou excessivamente comercial",
+    "desrespeito pelas tradições locais"
+  ],
+  "preferences": [
+    "convívio social",
+    "momentos de partilha",
+    "cultura de esplanada",
+    "gastronomia local",
+    "estilo de vida ao ar livre"
+  ],
+  "regulatory": [
+    "imposto sobre bebidas açucaradas (ISBA)",
+    "restrições de publicidade a menores de 16 anos (Lei n.º 30/2003)",
+    "transparência obrigatória em influenciadores e publicidade digital (Diretiva da UE)"
+  ],
+  "local_context": "O verão em Portugal é marcado pelas esplanadas ao final do dia, pelos festivais de música e pela cultura de convívio prolongado à mesa com amigos e família.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola é uma marca registada. Beba com responsabilidade."
+}

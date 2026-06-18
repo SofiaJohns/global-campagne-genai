@@ -1,0 +1,32 @@
+{
+  "country": "PL",
+  "language": "pl",
+  "tone": "autentyczny, optymistyczny, wspólnotowy, bezpośredni",
+  "avoid": [
+    "agresywna sprzedaż",
+    "sztuczne scenariusze",
+    "lekceważenie lokalnych tradycji",
+    "nadmierne użycie języka angielskiego"
+  ],
+  "preferences": [
+    "spotkania z przyjaciółmi",
+    "grillowanie (grill)",
+    "festiwale muzyczne",
+    "aktywny wypoczynek nad jeziorami",
+    "chwile wytchnienia w upalne dni"
+  ],
+  "regulatory": [
+    "podatek cukrowy (opłata cukrowa) wymusza ostrożność w komunikacji zdrowotnej",
+    "zakaz kierowania reklam produktów wysokocukrowych do dzieci poniżej 12 roku życia",
+    "wymóg jasnego oznaczania treści sponsorowanych zgodnie z ustawą o radiofonii i telewizji"
+  ],
+  "local_context": "Polskie lato to czas intensywnego celebrowania długich dni podczas grillowania w ogrodzie, wyjazdów nad mazurskie jeziora oraz uczestnictwa w licznych letnich festiwalach muzycznych.",
+  "copy_max_chars": {
+    "meta_1x1": 110,
+    "meta_9x16": 80,
+    "meta_1_91x1": 110,
+    "tiktok_9x16": 50,
+    "google_16x9": 80
+  },
+  "legal_mentions": "Coca-Cola jest zarejestrowanym znakiem towarowym. Pij odpowiedzialnie."
+}

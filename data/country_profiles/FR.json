@@ -1,0 +1,17 @@
+{
+  "country": "FR",
+  "language": "fr",
+  "tone": "direct, élégant, légèrement hédoniste",
+  "avoid": ["superlatifs excessifs", "claims santé implicites", "comparaisons directes concurrents"],
+  "preferences": ["convivialité", "plaisir partagé", "été méditerranéen", "terrasse"],
+  "regulatory": ["pas de claims bien-être sur boissons sucrées (loi Evin adaptée)", "DSA transparence pub ciblée"],
+  "local_context": "été = vacances, terrasse, apéro entre amis, mer, soleil du sud",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola est une marque déposée. À consommer avec modération."
+}

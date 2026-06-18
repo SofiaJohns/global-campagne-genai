@@ -1,0 +1,32 @@
+{
+  "country": "DK",
+  "language": "da",
+  "tone": "afslappet, autentisk, inkluderende, jordnær",
+  "avoid": [
+    "overdreven brug af superlativer",
+    "aggressivt salgssprog",
+    "kunstige eller for polerede livsstilsskildringer",
+    "misvisende sundhedsanprisninger"
+  ],
+  "preferences": [
+    "hygge",
+    "udendørs samvær",
+    "dansk sommerstemning",
+    "bæredygtighedsbevidsthed",
+    "uformelle sociale rammer"
+  ],
+  "regulatory": [
+    "overholdelse af Markedsføringsloven om god markedsføringsskik",
+    "Forbrugerombudsmandens retningslinjer for markedsføring af fødevarer til børn og unge",
+    "krav om tydelig identifikation af reklameindhold (DSA)"
+  ],
+  "local_context": "Dansk sommer er centreret omkring 'hygge', lange lyse aftener, strandture, festivaler og uformelle grillmiddage med venner og familie.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola er et registreret varemærke. Nydes bedst afkølet."
+}

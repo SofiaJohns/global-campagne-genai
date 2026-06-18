@@ -1,0 +1,31 @@
+{
+  "country": "ID",
+  "language": "id",
+  "tone": "hangat, inklusif, ceria, bersemangat",
+  "avoid": [
+    "konten yang menyinggung sensitivitas agama",
+    "penggambaran gaya hidup barat yang terlalu bebas",
+    "klaim kesehatan yang menyesatkan",
+    "penggunaan bahasa gaul yang kasar"
+  ],
+  "preferences": [
+    "kebersamaan keluarga dan teman",
+    "semangat gotong royong",
+    "kesegaran di tengah cuaca tropis",
+    "momen berbagi makanan (kuliner)"
+  ],
+  "regulatory": [
+    "kepatuhan terhadap Pedoman Perilaku Penyiaran dan Standar Program Siaran (P3SPS)",
+    "kewajiban mencantumkan informasi nilai gizi sesuai BPOM",
+    "larangan klaim kesehatan berlebihan pada produk pangan olahan"
+  ],
+  "local_context": "Musim panas di Indonesia identik dengan cuaca terik, liburan sekolah, serta tradisi berkumpul bersama keluarga dan teman untuk menikmati hidangan lokal yang menyegarkan.",
+  "copy_max_chars": {
+    "meta_1x1": 100,
+    "meta_9x16": 70,
+    "meta_1_91x1": 100,
+    "tiktok_9x16": 50,
+    "google_16x9": 70
+  },
+  "legal_mentions": "Coca-Cola adalah merek dagang terdaftar. Konsumsilah dengan bijak."
+}

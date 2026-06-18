@@ -1,0 +1,31 @@
+{
+  "country": "VN",
+  "language": "vi",
+  "tone": "nồng nhiệt, kết nối, tươi mới, đầy năng lượng",
+  "avoid": [
+    "hình ảnh phản cảm hoặc thiếu tôn trọng văn hóa truyền thống",
+    "các tuyên bố y tế không có căn cứ khoa học",
+    "so sánh trực tiếp hạ thấp đối thủ cạnh tranh",
+    "nội dung cổ súy lối sống không lành mạnh"
+  ],
+  "preferences": [
+    "tình cảm gia đình và sự gắn kết",
+    "trải nghiệm ẩm thực đường phố",
+    "không khí lễ hội mùa hè",
+    "sự sảng khoái tức thì trong thời tiết nóng ẩm"
+  ],
+  "regulatory": [
+    "tuân thủ Luật Quảng cáo số 16/2012/QH13 về tính trung thực",
+    "quy định về ghi nhãn dinh dưỡng theo Nghị định 43/2017/NĐ-CP",
+    "tuân thủ các quy định về bảo vệ trẻ em trong quảng cáo thực phẩm"
+  ],
+  "local_context": "Mùa hè tại Việt Nam gắn liền với những chuyến du lịch biển, các buổi tụ họp gia đình và sự sảng khoái cần thiết để giải nhiệt trong cái nóng gay gắt.",
+  "copy_max_chars": {
+    "meta_1x1": 80,
+    "meta_9x16": 60,
+    "meta_1_91x1": 80,
+    "tiktok_9x16": 40,
+    "google_16x9": 60
+  },
+  "legal_mentions": "Coca-Cola là nhãn hiệu đã đăng ký. Hãy thưởng thức có trách nhiệm."
+}

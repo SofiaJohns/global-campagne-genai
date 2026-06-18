@@ -1,0 +1,32 @@
+{
+  "country": "AT",
+  "language": "de",
+  "tone": "authentisch, herzlich, bodenständig, einladend",
+  "avoid": [
+    "übertriebene Superlative",
+    "aggressive Verkaufsargumente",
+    "irreführende Gesundheitsversprechen",
+    "künstlich wirkende Inszenierungen"
+  ],
+  "preferences": [
+    "Geselligkeit im Freien",
+    "Naturverbundenheit",
+    "Sommerfrische",
+    "gemeinsame Genussmomente",
+    "regionale Verbundenheit"
+  ],
+  "regulatory": [
+    "Einhaltung des Lebensmittelbuchs (Codex Alimentarius Austriacus)",
+    "Transparenz bei Influencer-Marketing gemäß Werbekodex",
+    "Strenge Kennzeichnungspflicht für Zuckergehalt und Nährwerte"
+  ],
+  "local_context": "Der österreichische Sommer ist geprägt von der 'Sommerfrische', dem Leben in Gastgärten, Bergwanderungen und dem Genuss an Seen bei geselligen Treffen mit Freunden und Familie.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola ist eine eingetragene Marke der The Coca-Cola Company."
+}

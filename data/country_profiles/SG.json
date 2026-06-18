@@ -1,0 +1,31 @@
+{
+  "country": "SG",
+  "language": "en",
+  "tone": "vibrant, inclusive, aspirational, community-focused",
+  "avoid": [
+    "overtly provocative or sexualized imagery",
+    "misleading health claims regarding sugar content",
+    "insensitivity toward multi-ethnic religious dietary customs",
+    "excessive use of Singlish that undermines brand premiumness"
+  ],
+  "preferences": [
+    "urban lifestyle and modern cityscapes",
+    "shared meals and hawker culture",
+    "youth-centric social gatherings",
+    "sustainability and eco-conscious messaging"
+  ],
+  "regulatory": [
+    "Nutri-Grade labelling requirements for sugar and saturated fat content",
+    "Prohibition of advertising for Grade D Nutri-Grade beverages to children",
+    "Singapore Code of Advertising Practice (SCAP) compliance"
+  ],
+  "local_context": "Summer in Singapore is a year-round tropical experience defined by high humidity, vibrant outdoor festivals, and a strong culture of gathering in air-conditioned malls or bustling hawker centers.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola is a registered trademark. Please enjoy responsibly."
+}

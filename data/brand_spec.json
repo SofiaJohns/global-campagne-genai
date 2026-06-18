@@ -1,0 +1,10 @@
+{
+  "primary_color_hex": "#F40009",
+  "secondary_colors_hex": ["#FFFFFF", "#000000"],
+  "color_tolerance": 15,
+  "logo_exclusion_zones": ["bottom_left", "top_right"],
+  "font_family": "Spencerian Script",
+  "clip_similarity_threshold": 0.85,
+  "clip_review_threshold": 0.70,
+  "brand_name": "Coca-Cola"
+}

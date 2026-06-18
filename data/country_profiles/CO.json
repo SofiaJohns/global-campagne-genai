@@ -1,0 +1,31 @@
+{
+  "country": "CO",
+  "language": "es",
+  "tone": "cálido, vibrante, optimista, familiar",
+  "avoid": [
+    "lenguaje excesivamente formal o distante",
+    "representaciones que ignoren la diversidad regional",
+    "promoción de consumo excesivo de azúcar",
+    "mensajes que sugieran beneficios nutricionales directos"
+  ],
+  "preferences": [
+    "reuniones familiares y sociales",
+    "celebraciones locales y festivales",
+    "clima tropical y refrescamiento",
+    "música y baile como eje de conexión"
+  ],
+  "regulatory": [
+    "Etiquetado frontal de advertencia (sellos octogonales negros) según Ley 2120 de 2021",
+    "Restricciones de publicidad dirigida a menores de edad",
+    "Obligatoriedad de incluir el mensaje de consumo responsable"
+  ],
+  "local_context": "El verano en Colombia se vive con la intensidad de las vacaciones escolares y festivales culturales donde la música, el baile y las reuniones al aire libre son el centro de la vida social.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola es una marca registrada. El consumo excesivo de azúcar es perjudicial para la salud."
+}

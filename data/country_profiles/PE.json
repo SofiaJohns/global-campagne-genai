@@ -1,0 +1,31 @@
+{
+  "country": "PE",
+  "language": "es",
+  "tone": "cálido, familiar, optimista, vibrante",
+  "avoid": [
+    "lenguaje excesivamente formal o distante",
+    "representaciones que ignoren la diversidad cultural peruana",
+    "promoción de consumo excesivo de azúcar",
+    "comparaciones desleales con competidores"
+  ],
+  "preferences": [
+    "reuniones familiares y con amigos",
+    "gastronomía local (maridaje)",
+    "playas y actividades al aire libre",
+    "sentido de comunidad y unión"
+  ],
+  "regulatory": [
+    "uso obligatorio de octógonos de advertencia (Ley de Alimentación Saludable)",
+    "prohibición de publicidad dirigida a menores de 16 años en ciertos horarios",
+    "cumplimiento con el Código de Protección y Defensa del Consumidor"
+  ],
+  "local_context": "El verano peruano se vive intensamente entre enero y marzo, marcado por las vacaciones escolares, las visitas masivas a las playas de la costa y la celebración de carnavales regionales.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola es una marca registrada. Evite el consumo excesivo."
+}

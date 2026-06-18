@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+output/
+models/
+scratch/
+.env
+*.log
+*.zip

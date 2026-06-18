@@ -1,0 +1,31 @@
+{
+  "country": "HU",
+  "language": "hu",
+  "tone": "barátságos, közvetlen, optimista, közösségi",
+  "avoid": [
+    "túlzottan formális vagy távolságtartó nyelvezet",
+    "egészségügyi állítások cukros üdítőkre",
+    "agresszív vagy tolakodó értékesítési stílus"
+  ],
+  "preferences": [
+    "közösségi élmények",
+    "nyári fesztiválok",
+    "Balaton-parti hangulat",
+    "baráti összejövetelek",
+    "hűsítő frissesség"
+  ],
+  "regulatory": [
+    "Népegészségügyi Termékadó (NETA) szabályozásnak való megfelelés",
+    "reklámok gyermekekre gyakorolt hatásának korlátozása (Mttv.)",
+    "tiszta és átlátható tájékoztatás a cukortartalomról"
+  ],
+  "local_context": "A magyar nyár a fesztiválok, a Balaton körüli kikapcsolódás és a barátokkal töltött hosszú, meleg esték időszaka.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "A Coca-Cola bejegyzett védjegy. Fogyassza felelősséggel."
+}

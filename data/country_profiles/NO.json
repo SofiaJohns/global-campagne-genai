@@ -1,0 +1,31 @@
+{
+  "country": "NO",
+  "language": "no",
+  "tone": "avslappet, inkluderende, autentisk, jordnær",
+  "avoid": [
+    "overdreven skryt eller superlativer",
+    "aggressiv salgsfremmende stil",
+    "fremstilling av sukkerholdig drikke som helseprodukt",
+    "kjønnsstereotypier"
+  ],
+  "preferences": [
+    "friluftsliv og natur",
+    "fellesskap og hygge",
+    "midnattssol og lange lyse kvelder",
+    "båtturer og skjærgård"
+  ],
+  "regulatory": [
+    "Forbud mot markedsføring av usunn mat og drikke rettet mot barn under 13 år (MFU)",
+    "Krav om tydelig merking av sukkerinnhold",
+    "Forbud mot villedende markedsføring (Markedsføringsloven)"
+  ],
+  "local_context": "Sommer i Norge handler om å maksimere utetiden i den korte, lyse sesongen gjennom grilling, båtliv og sosiale sammenkomster i parker eller på hytta.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola er et registrert varemerke. Nyt den som en del av et balansert kosthold."
+}

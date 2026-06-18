@@ -1,0 +1,32 @@
+{
+  "country": "KE",
+  "language": "sw",
+  "tone": "shangilifu, kijamii, mchangamfu, halisi",
+  "avoid": [
+    "picha za utovu wa nidhamu",
+    "madai ya kiafya yasiyothibitishwa",
+    "matumizi ya lugha ya matusi au dharau",
+    "picha zinazokiuka maadili ya kitamaduni ya familia"
+  ],
+  "preferences": [
+    "sherehe za pamoja",
+    "muziki na densi",
+    "michezo ya timu",
+    "vyakula vya kitamaduni (nyama choma)",
+    "uhusiano wa kirafiki"
+  ],
+  "regulatory": [
+    "Kufuata kanuni za Mamlaka ya Mawasiliano ya Kenya (CA) kuhusu matangazo ya watoto",
+    "Uzingatiaji wa viwango vya Mamlaka ya Kitaifa ya Chakula na Dawa (KEBS) kuhusu uwekaji lebo",
+    "Kuzuia matangazo ya kupotosha chini ya Sheria ya Ulinzi wa Mtumiaji"
+  ],
+  "local_context": "Msimu wa joto nchini Kenya unahusishwa na sherehe za nje, mikusanyiko ya familia, na matamasha ya muziki yanayoadhimisha utamaduni wa kijamii.",
+  "copy_max_chars": {
+    "meta_1x1": 150,
+    "meta_9x16": 100,
+    "meta_1_91x1": 150,
+    "tiktok_9x16": 70,
+    "google_16x9": 100
+  },
+  "legal_mentions": "Coca-Cola ni chapa iliyosajiliwa. Furahia kwa uwajibikaji."
+}

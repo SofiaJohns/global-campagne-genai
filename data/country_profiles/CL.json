@@ -1,0 +1,31 @@
+{
+  "country": "CL",
+  "language": "es",
+  "tone": "cercano, optimista, vibrante, auténtico",
+  "avoid": [
+    "uso de personajes que atraigan a menores de 14 años",
+    "exceso de sellos de advertencia en el diseño visual",
+    "promoción de consumo excesivo o irresponsable",
+    "lenguaje discriminatorio o clasista"
+  ],
+  "preferences": [
+    "asados y reuniones familiares",
+    "playa y vida al aire libre",
+    "momentos de conexión emocional",
+    "frescura ante el calor extremo"
+  ],
+  "regulatory": [
+    "Ley 20.606 sobre etiquetado y publicidad de alimentos (Ley de Etiquetado)",
+    "Prohibición de publicidad de productos con sellos 'Alto en' en medios dirigidos a menores de 14 años",
+    "Obligatoriedad de incluir advertencias sanitarias claras en piezas gráficas"
+  ],
+  "local_context": "El verano chileno se vive intensamente entre enero y febrero, marcado por las vacaciones, los asados familiares en terrazas y las escapadas a la costa central o el sur del país bajo un sol radiante.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola es una marca registrada. Elige vivir sano."
+}

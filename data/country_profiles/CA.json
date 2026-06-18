@@ -1,0 +1,33 @@
+{
+  "country": "CA",
+  "language": "en",
+  "tone": "inclusive, optimistic, authentic, refreshing",
+  "avoid": [
+    "aggressive sales tactics",
+    "cultural appropriation",
+    "misleading health claims",
+    "excessive sugar consumption promotion"
+  ],
+  "preferences": [
+    "outdoor gatherings",
+    "cottage culture",
+    "diversity and inclusion",
+    "sustainability",
+    "backyard BBQs"
+  ],
+  "regulatory": [
+    "Ad Standards Code of Advertising Standards",
+    "Consumer Packaging and Labelling Act",
+    "Health Canada guidelines on marketing to children",
+    "Competition Act regarding deceptive marketing"
+  ],
+  "local_context": "Summer in Canada is a short, cherished season defined by cottage getaways, backyard BBQs, and enjoying the outdoors before the cold returns.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola is a registered trademark. Enjoy responsibly."
+}

@@ -1,0 +1,32 @@
+{
+  "country": "ES",
+  "language": "es",
+  "tone": "cercano, vitalista, optimista, auténtico",
+  "avoid": [
+    "exceso de formalidad",
+    "mensajes que ignoren la importancia de la vida social",
+    "promesas de salud o beneficios nutricionales directos",
+    "comparativas agresivas con la competencia"
+  ],
+  "preferences": [
+    "sobremesa y encuentros sociales",
+    "estilo de vida mediterráneo",
+    "terrazas y chiringuitos",
+    "celebraciones al aire libre",
+    "frescura ante el calor extremo"
+  ],
+  "regulatory": [
+    "cumplimiento del Código PAOS sobre publicidad de alimentos dirigida a menores",
+    "etiquetado nutricional obligatorio según Reglamento UE 1169/2011",
+    "restricciones de la Ley General de Publicidad sobre publicidad engañosa"
+  ],
+  "local_context": "El verano en España se define por la cultura de la calle, las largas sobremesas, las verbenas populares y la búsqueda constante de frescura en terrazas junto al mar o en plazas urbanas.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola es una marca registrada. Disfruta de Coca-Cola con responsabilidad."
+}

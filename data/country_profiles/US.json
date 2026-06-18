@@ -1,0 +1,17 @@
+{
+  "country": "US",
+  "language": "en",
+  "tone": "energetic, bold, inclusive, optimistic",
+  "avoid": ["health claims not substantiated by FTC standards", "misleading comparisons"],
+  "preferences": ["freedom", "summer fun", "sports", "diversity", "road trips", "BBQ culture"],
+  "regulatory": ["FTC guidelines — all claims must be truthful and substantiated", "CAN-SPAM if email"],
+  "local_context": "summer = July 4th, beach, baseball, cookouts, music festivals",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola is a registered trademark of The Coca-Cola Company."
+}

@@ -1,0 +1,17 @@
+{
+  "country": "UK",
+  "language": "en-GB",
+  "tone": "witty, understated, warm, community-focused",
+  "avoid": ["health or nutrition claims on high-sugar products (HFSS rules)", "targeting under-18 content", "excessive Americanisms"],
+  "preferences": ["British summer", "pub culture", "festivals (Glastonbury)", "cricket", "humour"],
+  "regulatory": ["HFSS — no advertising high fat/sugar/salt products to under-18s", "ASA CAP code", "DSA transparency"],
+  "local_context": "summer = bank holidays, garden parties, Wimbledon, the pub, British festival season",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola is a registered trademark of The Coca-Cola Company."
+}

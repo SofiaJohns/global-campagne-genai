@@ -1,0 +1,31 @@
+{
+  "country": "AU",
+  "language": "en",
+  "tone": "laid-back, inclusive, vibrant, authentic",
+  "avoid": [
+    "overly formal or stiff language",
+    "exaggerated health claims",
+    "cultural appropriation",
+    "misleading environmental claims"
+  ],
+  "preferences": [
+    "mateship and social connection",
+    "beach and outdoor lifestyle",
+    "barbecue culture",
+    "summer festivals and cricket"
+  ],
+  "regulatory": [
+    "Ad Standards Code of Ethics regarding responsible marketing to children",
+    "TGA and ACCC guidelines on truthful representation of nutritional content",
+    "Food Standards Code (FSANZ) regarding sugar labeling and health star ratings"
+  ],
+  "local_context": "Summer in Australia is defined by long days at the beach, backyard barbecues, and the festive spirit of the holiday season and cricket matches.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola is a registered trademark. Enjoy responsibly."
+}

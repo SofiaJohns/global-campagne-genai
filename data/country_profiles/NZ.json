@@ -1,0 +1,32 @@
+{
+  "country": "NZ",
+  "language": "en",
+  "tone": "relaxed, authentic, inclusive, optimistic",
+  "avoid": [
+    "overly aggressive sales tactics",
+    "cultural appropriation of Māori motifs",
+    "unsubstantiated health claims",
+    "excessive focus on materialism"
+  ],
+  "preferences": [
+    "outdoor lifestyle",
+    "beach culture",
+    "backyard BBQs",
+    "community connection",
+    "sustainability"
+  ],
+  "regulatory": [
+    "ASA Code for Advertising Food and Beverages to Children",
+    "Fair Trading Act 1986 regarding misleading claims",
+    "Health Star Rating system compliance"
+  ],
+  "local_context": "Summer in New Zealand is defined by long, sun-drenched days spent at the beach, backyard BBQs with whānau, and the festive spirit of the holiday season.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola is a registered trademark. Enjoy in moderation."
+}

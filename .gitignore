@@ -1,0 +1,44 @@
+# Environnement Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Variables d'environnement
+.env
+.env.*
+!.env.vercel.example
+
+# Outputs pipeline (images générées, ZIPs)
+output/
+*.zip
+
+# Modèles ML (trop lourds pour git)
+models/
+
+# Logs
+*.log
+
+# Scratch / brouillons
+scratch/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Vercel local
+.vercel/
+pulse-by-coca-cola/frontend/
+pulse-by-coca-cola/

@@ -1,0 +1,17 @@
+{
+  "country": "JP",
+  "language": "ja",
+  "tone": "harmonieux, subtil, collectif, saisonnier",
+  "avoid": ["références directes à la compétition", "humour sarcastique", "individualisme excessif", "exagération"],
+  "preferences": ["nature", "saisons", "groupe et harmonie", "esthétique minimaliste", "traditions estivales"],
+  "regulatory": ["pas de claims santé implicites", "Loi sur les transactions commerciales premium (景品表示法)"],
+  "local_context": "été = matsuri (festivals), feux d'artifice (hanabi), yukata, kakigori (glace pilée), plages",
+  "copy_max_chars": {
+    "meta_1x1": 60,
+    "meta_9x16": 45,
+    "meta_1_91x1": 60,
+    "tiktok_9x16": 30,
+    "google_16x9": 60
+  },
+  "legal_mentions": "コカ・コーラはThe Coca-Cola Companyの登録商標です。"
+}

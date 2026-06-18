@@ -1,0 +1,32 @@
+{
+  "country": "BR",
+  "language": "pt",
+  "tone": "vibrante, caloroso, inclusivo, otimista",
+  "avoid": [
+    "estereótipos culturais ofensivos",
+    "apelo excessivo ao consumo infantil",
+    "promessas de benefícios nutricionais ou de saúde",
+    "linguagem excessivamente formal ou distante"
+  ],
+  "preferences": [
+    "conexão emocional e amizade",
+    "cultura do churrasco e encontros",
+    "energia do verão tropical",
+    "diversidade e brasilidade",
+    "momentos de celebração coletiva"
+  ],
+  "regulatory": [
+    "Conformidade com o Código Brasileiro de Autorregulamentação Publicitária (CONAR)",
+    "Restrições de publicidade de alimentos com alto teor de açúcar para o público infantil",
+    "Obrigação de clareza em peças publicitárias conforme o Código de Defesa do Consumidor"
+  ],
+  "local_context": "O verão brasileiro é marcado pelo calor intenso, férias escolares, festas populares como o Carnaval e a cultura de confraternização ao ar livre em praias e reuniões familiares.",
+  "copy_max_chars": {
+    "meta_1x1": 150,
+    "meta_9x16": 100,
+    "meta_1_91x1": 150,
+    "tiktok_9x16": 70,
+    "google_16x9": 100
+  },
+  "legal_mentions": "Coca-Cola é uma marca registrada. Aprecie com moderação."
+}

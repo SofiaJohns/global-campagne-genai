@@ -1,0 +1,32 @@
+{
+  "country": "TR",
+  "language": "tr",
+  "tone": "sıcak, samimi, enerjik, kapsayıcı",
+  "avoid": [
+    "dini değerlere veya hassasiyetlere aykırı içerik",
+    "aşırı batılılaşmış veya yerel kültürden kopuk yaşam tarzları",
+    "sağlık beyanları ve yanıltıcı beslenme iddiaları",
+    "çocukları hedef alan agresif pazarlama"
+  ],
+  "preferences": [
+    "aile ve arkadaş sofraları",
+    "yaz tatili ve sahil kültürü",
+    "paylaşma ve birliktelik",
+    "serinleme ihtiyacı",
+    "geleneksel misafirperverlik"
+  ],
+  "regulatory": [
+    "Ticari Reklam ve Haksız Ticari Uygulamalar Yönetmeliği'ne uyum",
+    "Gıda reklamlarında besin değerleri ve sağlık beyanlarına ilişkin kısıtlamalar",
+    "Tüketiciyi koruma kanunu gereği şeffaf ve yanıltıcı olmayan iletişim"
+  ],
+  "local_context": "Yaz ayları Türkiye'de aile buluşmaları, uzun akşam yemekleri ve sıcak havada serinletici içeceklerle geçirilen keyifli tatil dönemlerini ifade eder.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola tescilli bir markadır. Dengeli beslenmeye özen gösteriniz."
+}

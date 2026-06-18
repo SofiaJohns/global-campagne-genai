@@ -1,0 +1,32 @@
+{
+  "country": "CZ",
+  "language": "cs",
+  "tone": "autentický, přátelský, neformální, optimistický",
+  "avoid": [
+    "přehnaně agresivní prodejní tón",
+    "klamavé zdravotní benefity",
+    "přímé znevažování konkurence",
+    "příliš formální nebo strojený jazyk"
+  ],
+  "preferences": [
+    "grilování na zahradě",
+    "pobyt v přírodě a u vody",
+    "letní hudební festivaly",
+    "setkávání s přáteli na zahrádkách",
+    "aktivní odpočinek"
+  ],
+  "regulatory": [
+    "povinné označení nutričních hodnot dle nařízení EU 1169/2011",
+    "zákaz klamavé reklamy dle zákona č. 40/1995 Sb.",
+    "dodržování etického kodexu reklamy Rady pro reklamu (RPR)"
+  ],
+  "local_context": "Léto v Česku je spojeno s tradicí grilování, výlety do přírody, koupáním v přehradách a návštěvami venkovních zahrádek restaurací.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola je registrovaná ochranná známka. Pijte s mírou."
+}

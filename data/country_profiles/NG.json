@@ -1,0 +1,31 @@
+{
+  "country": "NG",
+  "language": "en",
+  "tone": "vibrant, communal, optimistic, energetic",
+  "avoid": [
+    "offensive religious imagery",
+    "excessive displays of intimacy",
+    "misleading health claims",
+    "disrespect for traditional authority"
+  ],
+  "preferences": [
+    "celebratory gatherings",
+    "Afrobeats music culture",
+    "shared meals with family",
+    "youthful ambition and energy"
+  ],
+  "regulatory": [
+    "NAFDAC guidelines on food and beverage labeling",
+    "ARCON code on truthful and decent advertising",
+    "mandatory disclosure of sugar content"
+  ],
+  "local_context": "Summer in Nigeria coincides with the peak of the rainy season and vibrant outdoor festivities, where ice-cold refreshments are central to social bonding and hospitality.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola is a registered trademark. Enjoy responsibly."
+}

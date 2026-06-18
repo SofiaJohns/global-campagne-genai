@@ -1,0 +1,32 @@
+{
+  "country": "GH",
+  "language": "en",
+  "tone": "vibrant, communal, optimistic, rhythmic",
+  "avoid": [
+    "disrespect for traditional authority or elders",
+    "excessive focus on individualism over community",
+    "misrepresentation of religious or cultural symbols",
+    "unsubstantiated health claims regarding sugar content"
+  ],
+  "preferences": [
+    "high-energy music and dance",
+    "family and community gatherings",
+    "street food culture",
+    "celebratory spirit",
+    "vivid, colorful aesthetics"
+  ],
+  "regulatory": [
+    "FDA Ghana guidelines on labeling and advertising of food products",
+    "Advertising Association of Ghana (AAG) code of ethics regarding truthfulness",
+    "Prohibition of misleading health benefits for high-sugar beverages"
+  ],
+  "local_context": "Summer in Ghana coincides with the peak of the rainy season and vibrant festivals like Homowo, characterized by communal feasting, outdoor music, and high-energy social gatherings.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola is a registered trademark. Enjoy responsibly."
+}

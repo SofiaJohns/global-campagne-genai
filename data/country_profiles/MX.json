@@ -1,0 +1,32 @@
+{
+  "country": "MX",
+  "language": "es",
+  "tone": "cálido, familiar, festivo, auténtico",
+  "avoid": [
+    "personajes infantiles en empaques o publicidad",
+    "exceso de azúcar como beneficio nutricional",
+    "mensajes que promuevan el sedentarismo",
+    "uso de lenguaje discriminatorio o clasista"
+  ],
+  "preferences": [
+    "reuniones familiares y con amigos",
+    "celebraciones y festividades locales",
+    "gastronomía mexicana",
+    "clima cálido y refrescancia",
+    "sentido de comunidad"
+  ],
+  "regulatory": [
+    "etiquetado frontal de advertencia (NOM-051-SCFI/SSA1)",
+    "prohibición de publicidad de productos con sellos en programas infantiles",
+    "restricciones de horario para publicidad en TV y radio"
+  ],
+  "local_context": "El verano en México es una temporada de vacaciones escolares y reuniones sociales intensas, donde la convivencia en torno a la comida y las bebidas frías es el eje central de la vida cotidiana.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola es una marca registrada. Consume responsablemente."
+}

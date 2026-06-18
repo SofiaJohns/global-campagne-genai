@@ -1,0 +1,32 @@
+{
+  "country": "SE",
+  "language": "sv",
+  "tone": "avslappnad, inkluderande, ärlig, anspråkslös",
+  "avoid": [
+    "överdriven patriotism",
+    "aggressiv säljton",
+    "osannolika hälsopåståenden",
+    "skrytande budskap"
+  ],
+  "preferences": [
+    "fika-kulturen",
+    "närhet till naturen",
+    "midnattssol",
+    "gemenskap utomhus",
+    "hållbarhetstänk"
+  ],
+  "regulatory": [
+    "Marknadsföringslagen kräver god marknadsföringssed",
+    "Särskild aktsamhet vid marknadsföring mot barn under 16 år",
+    "Livsmedelsverkets regler för näringspåståenden"
+  ],
+  "local_context": "Svensk sommar präglas av ljusa nätter, midsommarfirande och en stark längtan efter att spendera tid i skärgården eller parker så fort solen tittar fram.",
+  "copy_max_chars": {
+    "meta_1x1": 110,
+    "meta_9x16": 80,
+    "meta_1_91x1": 110,
+    "tiktok_9x16": 50,
+    "google_16x9": 80
+  },
+  "legal_mentions": "Coca-Cola är ett registrerat varumärke. Njut ansvarsfullt."
+}

@@ -1,0 +1,33 @@
+{
+  "country": "IT",
+  "language": "it",
+  "tone": "solare, conviviale, autentico, emozionale",
+  "avoid": [
+    "eccessiva formalità",
+    "claims salutistici non verificati",
+    "rappresentazione di comportamenti irresponsabili",
+    "iperboli linguistiche poco naturali"
+  ],
+  "preferences": [
+    "convivialità a tavola",
+    "rituali dell'aperitivo",
+    "bellezza del paesaggio italiano",
+    "legami familiari e di amicizia",
+    "spensieratezza estiva"
+  ],
+  "regulatory": [
+    "rispetto del Codice di Autodisciplina Pubblicitaria IAP",
+    "trasparenza obbligatoria per influencer marketing (linee guida AGCM)",
+    "divieto di pubblicità ingannevole su proprietà nutrizionali",
+    "rispetto delle norme sulla tutela dei minori"
+  ],
+  "local_context": "L'estate italiana è sinonimo di vacanze al mare, lunghe cene all'aperto, il rito dell'aperitivo al tramonto e la celebrazione della 'dolce vita' in compagnia.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola è un marchio registrato. Bevi responsabilmente."
+}

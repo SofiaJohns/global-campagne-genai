@@ -1,0 +1,25 @@
+{
+  "name": "Campagne Été 2026",
+  "campaign_type": "summer",
+  "global_message": "Cet été, chaque moment de fraîcheur devient un souvenir. Coca-Cola, le goût qui unit.",
+  "tone_global": "joyful, energetic, refreshing, inclusive",
+  "target_audience": "18-35 ans, urban et périurbain, actif, social",
+  "key_visuals": [
+    "bouteille Coca-Cola iconique en verre avec gouttelettes",
+    "rouge Coca-Cola éclatant",
+    "groupe de jeunes adultes partageant un moment estival",
+    "lumière dorée de l'été"
+  ],
+  "forbidden_elements": [
+    "claims santé ou diététiques",
+    "comparaisons directes avec concurrents",
+    "ciblage enfants",
+    "alcool ou comportements à risque"
+  ],
+  "cta": "Taste the Feeling",
+  "extra": {
+    "campaign_hashtag": "#TasteTheFeeling",
+    "discount_offer": null,
+    "product_focus": "Coca-Cola Original Taste"
+  }
+}

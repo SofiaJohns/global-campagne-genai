@@ -1,0 +1,31 @@
+{
+  "country": "PH",
+  "language": "tl",
+  "tone": "masigla, mapagmahal, nakaka-relate, puno ng saya",
+  "avoid": [
+    "pagpapakita ng labis na pag-aaksaya ng pagkain",
+    "paglapastangan sa mga relihiyosong tradisyon",
+    "mapanirang pahayag laban sa mga lokal na kakumpitensya",
+    "paggamit ng wikang masyadong pormal o banyaga"
+  ],
+  "preferences": [
+    "pamilya at barkada (bayanihan spirit)",
+    "fiesta at selebrasyon",
+    "refreshment sa gitna ng matinding init",
+    "pagkain (food trip)"
+  ],
+  "regulatory": [
+    "Pagsunod sa Food and Drug Administration (FDA) guidelines sa pag-label ng asukal",
+    "Ad Standards Council (ASC) approval para sa lahat ng materyales",
+    "Bawal ang mapanlinlang na claims tungkol sa benepisyong pangkalusugan"
+  ],
+  "local_context": "Ang tag-init sa Pilipinas ay panahon ng mga fiesta, beach trips, at pagtitipon ng pamilya kung saan ang malamig na inumin ay mahalagang bahagi ng bawat salu-salo.",
+  "copy_max_chars": {
+    "meta_1x1": 110,
+    "meta_9x16": 80,
+    "meta_1_91x1": 110,
+    "tiktok_9x16": 50,
+    "google_16x9": 80
+  },
+  "legal_mentions": "Ang Coca-Cola ay isang rehistradong tatak. Uminom nang may katamtaman."
+}

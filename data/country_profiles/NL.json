@@ -1,0 +1,31 @@
+{
+  "country": "NL",
+  "language": "nl",
+  "tone": "nuchter, informeel, direct, optimistisch",
+  "avoid": [
+    "overdreven opschepperij of bombastische claims",
+    "onrealistische levensstijl-beloftes",
+    "agressieve verkooptechnieken",
+    "misleidende gezondheidsclaims"
+  ],
+  "preferences": [
+    "gezelligheid",
+    "buitenleven en terrassen",
+    "duurzaamheid en inclusiviteit",
+    "spontane sociale momenten"
+  ],
+  "regulatory": [
+    "Reclamecode voor Voedingsmiddelen (RVV) naleving",
+    "strikte regels voor marketing gericht op kinderen onder de 13 jaar",
+    "transparantievereisten voor influencers en gesponsorde content"
+  ],
+  "local_context": "De zomer in Nederland draait om het maximaal benutten van zonnige dagen op het terras, festivals en informele barbecues met vrienden en familie.",
+  "copy_max_chars": {
+    "meta_1x1": 125,
+    "meta_9x16": 90,
+    "meta_1_91x1": 125,
+    "tiktok_9x16": 60,
+    "google_16x9": 90
+  },
+  "legal_mentions": "Coca-Cola is een gedeponeerd handelsmerk. Geniet van Coca-Cola als onderdeel van een gebalanceerd dieet."
+}
