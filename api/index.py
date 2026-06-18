@@ -48,6 +48,7 @@ def _save_state(theme: str, cards: list[dict], quota: dict) -> None:
             "Authorization": f"Bearer {token}",
             "Content-Type": "application/json",
             "x-allow-overwrite": "1",
+            "x-add-random-suffix": "0",
         },
         data=body.encode(),
         timeout=15,
