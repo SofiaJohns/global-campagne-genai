@@ -43,12 +43,21 @@ def upload_blob(image_path: Path, token: str, project_prefix: str = "pulse") -> 
     return resp.json()["url"]
 
 
-def push_to_kv(state: dict, kv_url: str, kv_token: str) -> None:
-    """Pousse l'état dans Vercel KV via l'API REST Upstash."""
-    from upstash_redis import Redis
-    r = Redis(url=kv_url, token=kv_token)
-    r.set("pulse_state", json.dumps(state))
-    print("[KV] État enregistré dans Vercel KV")
+def push_state_to_blob(state: dict, token: str) -> None:
+    """Pousse state.json dans Vercel Blob."""
+    body = json.dumps(state, ensure_ascii=False).encode()
+    resp = requests.put(
+        "https://blob.vercel-storage.com/pulse/state.json",
+        headers={
+            "Authorization": f"Bearer {token}",
+            "Content-Type": "application/json",
+            "x-allow-overwrite": "1",
+        },
+        data=body,
+        timeout=30,
+    )
+    resp.raise_for_status()
+    print(f"[Blob] state.json → {resp.json().get('url', 'OK')}")
 
 
 def main():
@@ -57,12 +66,9 @@ def main():
     args = parser.parse_args()
 
     blob_token = os.environ.get("BLOB_READ_WRITE_TOKEN")
-    kv_url = os.environ.get("KV_REST_API_URL")
-    kv_token = os.environ.get("KV_REST_API_TOKEN")
 
-    if not blob_token or not kv_url or not kv_token:
-        print("ERREUR : variables d'environnement manquantes.")
-        print("  BLOB_READ_WRITE_TOKEN, KV_REST_API_URL, KV_REST_API_TOKEN")
+    if not blob_token:
+        print("ERREUR : BLOB_READ_WRITE_TOKEN manquant.")
         sys.exit(1)
 
     run_dir = Path(args.run)
@@ -116,7 +122,7 @@ def main():
     if quota:
         state["quota"] = quota
 
-    push_to_kv(state, kv_url, kv_token)
+    push_state_to_blob(state, blob_token)
 
     # Sauvegarde locale du cards.json mis à jour
     cards_json_path.write_text(json.dumps(state, indent=2, ensure_ascii=False), encoding="utf-8")

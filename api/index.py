@@ -1,44 +1,57 @@
 """
 Pulse Studio — Flask serverless pour Vercel.
-État (cards) → Vercel KV (Upstash Redis).
+État (cards) → Vercel Blob (state.json à chemin fixe).
 Images → Vercel Blob (URLs absolues dans card.image_path).
 Regen/theme-change → désactivés (nécessitent GPU local).
+Un seul token requis : BLOB_READ_WRITE_TOKEN.
 """
 import os
 import sys
 import json
 
+import requests
 from flask import Flask, request, jsonify, Response
 from jinja2 import Template
 
-# Accès au package parent depuis api/
 sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
 from core.preview_builder import TEMPLATE, LEGAL_MENTION, _DEFAULT_QUOTA
 
 app = Flask(__name__)
 
+_STATE_BLOB = "pulse/state.json"
 
-# ── KV helpers (Upstash Redis via Vercel KV) ──────────────────────────────
 
-def _kv():
-    from upstash_redis import Redis
-    return Redis(
-        url=os.environ["KV_REST_API_URL"],
-        token=os.environ["KV_REST_API_TOKEN"],
-    )
+def _blob_token() -> str:
+    return os.environ["BLOB_READ_WRITE_TOKEN"]
 
 
 def _get_state() -> tuple[str, list[dict], dict]:
-    """Retourne (theme, cards, quota) depuis KV."""
-    raw = _kv().get("pulse_state")
-    if not raw:
-        return "summer", [], _DEFAULT_QUOTA
-    state = json.loads(raw) if isinstance(raw, str) else raw
-    return state.get("theme", "summer"), state.get("cards", []), state.get("quota", _DEFAULT_QUOTA)
+    token = _blob_token()
+    store_id = token.split("_")[3]  # extrait l'ID du store depuis le token
+    url = f"https://{store_id}.public.blob.vercel-storage.com/{_STATE_BLOB}"
+    try:
+        r = requests.get(url, timeout=10)
+        if r.status_code == 200:
+            state = r.json()
+            return state.get("theme", "summer"), state.get("cards", []), state.get("quota", _DEFAULT_QUOTA)
+    except Exception:
+        pass
+    return "summer", [], _DEFAULT_QUOTA
 
 
 def _save_state(theme: str, cards: list[dict], quota: dict) -> None:
-    _kv().set("pulse_state", json.dumps({"theme": theme, "cards": cards, "quota": quota}))
+    token = _blob_token()
+    body = json.dumps({"theme": theme, "cards": cards, "quota": quota}, ensure_ascii=False)
+    requests.put(
+        f"https://blob.vercel-storage.com/{_STATE_BLOB}",
+        headers={
+            "Authorization": f"Bearer {token}",
+            "Content-Type": "application/json",
+            "x-allow-overwrite": "1",
+        },
+        data=body.encode(),
+        timeout=15,
+    )
 
 
 # ── Routes ────────────────────────────────────────────────────────────────
